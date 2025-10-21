@@ -1,0 +1,21 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Demo (UI)",
+      "type": "python",
+      "request": "launch",
+      "module": "src.main",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    },
+    {
+      "name": "Calibrate HSV",
+      "type": "python",
+      "request": "launch",
+      "module": "src.calibrate_hsv",
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ]
+}
